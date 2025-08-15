@@ -1,4 +1,4 @@
-package com.guruprasad.studysmartandroidapp.Components
+package com.guruprasad.studysmartandroidapp.presentation.Components
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
